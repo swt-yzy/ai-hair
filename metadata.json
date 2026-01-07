@@ -1,0 +1,7 @@
+{
+  "name": "Copy of AI 发型师",
+  "description": "一个专业的 AI 驱动发型设计平台，支持智能脸型匹配、深度定制化发型生成及个性化审美偏好设置。",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
